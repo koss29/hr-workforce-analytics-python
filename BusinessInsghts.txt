@@ -1,0 +1,45 @@
+# Business Insights
+
+# Workforce Overview
+
+* The dataset contains 3,150 employee records across six departments.
+* Around 82% of employees are currently active, indicating a stable workforce.
+* Voluntary resignations are considerably higher than terminations for cause, suggesting that employee retention should be an area of focus.
+
+
+# Department Analysis
+
+* The Production department is the largest, employing over two-thirds of the workforce.
+* IT/IS is the second-largest department, followed by Sales.
+* The Executive Office has the smallest workforce.
+
+
+# Performance Analysis
+
+* Admin Offices recorded the highest average employee performance rating.
+* Production, despite having the largest workforce, maintained a competitive performance score.
+* Executive Office showed the lowest average performance rating, indicating opportunities for improvement.
+
+
+# Employee Engagement
+
+* Employees in the Executive Office reported the highest engagement levels.
+Production employees had comparatively lower engagement scores.
+Higher engagement does not always correspond to higher performance, highlighting the importance of evaluating multiple HR metrics together.
+
+
+# Employee Satisfaction
+
+* Sales employees reported the highest satisfaction scores.
+* Admin Offices achieved the highest performance while recording the lowest satisfaction score, which may require further investigation.
+
+
+## Work-Life Balance
+
+* Executive Office employees reported the best work-life balance.
+* Production employees had the lowest work-life balance scores, suggesting potential workload or scheduling challenges.
+
+
+# Overall Conclusion
+
+The analysis highlights noticeable differences in employee performance, engagement, satisfaction, and work-life balance across departments. While some departments perform well in one area, they may require improvement in others. These insights can help HR teams make informed decisions to improve employee experience, enhance productivity, and support long-term organizational growth.
